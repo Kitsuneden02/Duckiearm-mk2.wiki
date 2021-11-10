@@ -12,4 +12,4 @@ Posteriormente nos encargamos de investigar lo necesario para comenzar a trabaja
 
 Por último se nos instruyó a como acceder a las Raspberry Pi con la cual se desarrollará el proyecto.
 
-Para la próxima semana se tiene planificado comenzar a utilizar visión computacional para posteriormente trabajar con la cinemática.
+Para la próxima semana se tiene planificado comenzar a utilizar visión computacional para posteriormente trabajar con la cinemática. Una vez finalizado esto, se utilizará la visión computacional para entrenar la red neuronal.
