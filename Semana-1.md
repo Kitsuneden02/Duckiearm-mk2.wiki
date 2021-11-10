@@ -11,3 +11,5 @@ Antes que todo se planificó la distribución del equipo para un mejor avance de
 Posteriormente nos encargamos de investigar lo necesario para comenzar a trabajar de lleno en el proyecto (se seguirá investigando igualmente a lo largo del proyecto), en esta semana se investigó sobre la cinemática directa e inversa y redes neuronales, también se repasó y profundizó la visión computacional.
 
 Por último se nos instruyó a como acceder a las Raspberry Pi con la cual se desarrollará el proyecto.
+
+Para la próxima semana se tiene planificado comenzar a utilizar visión computacional para posteriormente trabajar con la cinemática.
