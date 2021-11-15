@@ -3,7 +3,7 @@ Se logró parcialmente (ya que tiene algunos detalles) detectar la pastilla verd
 
 Para esta semana se espera cambiar el reconocimiento por color a un reconocimiento de figuras.
 # Cinemática
-Se investigó sobre la cinemática directa e inversa, como también sobre matrices homogéneas y transformaciones asociadas.
+Se investigó sobre la cinemática directa e inversa, como también sobre matrices de transformaciones homogéneas.
 
 (Objetivo pendiente)
 # General
