@@ -4,9 +4,9 @@
 * $ cd duckietown/mkr2-mlp | Entrar en la carpeta sin modificaciones del duckiearm
 * $ cd .. | Carpeta anterior
 * $ screen -list | Lista de pantallas abiertas
-* $ screen -r _pantalla_ | "Ingresar" a una pantalla
-* $ screen -d _pantalla_ | Salir de una pantalla
-* $ python <archivo> | Ejecutar un script de python
+* $ screen -r _**pantalla**_ | "Ingresar" a una pantalla
+* $ screen -d _**pantalla**_ | Salir de una pantalla
+* $ python _**archivo**_ | Ejecutar un script de python
 * Ctrl + C | Matar proceso actual
 
 ***
