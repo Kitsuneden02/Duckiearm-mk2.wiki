@@ -1,6 +1,8 @@
 # Visión Computacional
 Se logró parcialmente (ya que tiene algunos detalles) detectar la pastilla verde de la grúa a través de reconocimiento de color.
 
+![](https://github.com/Kitsuneden02/Duckiearm-mk2/blob/main/imagen_2021-11-15_184104.png)
+
 Para esta semana se espera cambiar el reconocimiento por color a un reconocimiento de figuras.
 # Cinemática
 Se investigó sobre la cinemática directa e inversa, como también sobre matrices de transformaciones homogéneas.
