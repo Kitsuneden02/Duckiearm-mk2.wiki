@@ -1,0 +1,13 @@
+# Visión Computacional
+Se logró parcialmente (ya que tiene algunos detalles) detectar la pastilla verde de la grúa a través de reconocimiento de color.
+
+Para esta semana se espera cambiar el reconocimiento por color a un reconocimiento de figuras.
+# Cinemática
+Se investigó sobre la cinemática directa e inversa, como también sobre matrices homogéneas y transformaciones asociadas.
+
+(Objetivo pendiente)
+# General
+Se añadió una nueva página a la wiki "Comandos útiles".
+***
+El próximo objetivo en común es desarrollar la red neuronal que pueda combinar la visión computacional junto con la cinemática para lograr mover la grúa adecuadamente. 
+> Nota: Este objetivo podría no ser finalizado en su totalidad para la próxima semana.
