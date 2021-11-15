@@ -8,6 +8,7 @@ Se investigó sobre la cinemática directa e inversa, como también sobre matric
 Para esta semana se espera:
 * Obtener una función para transformar entre los dos sistemas
 * Obtener la cinemática del robot
+> Link util: http://hades.mech.northwestern.edu/images/7/7f/MR.pdf
 # General
 Se añadió una nueva página a la wiki "Comandos útiles".
 ***
