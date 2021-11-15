@@ -5,7 +5,9 @@ Para esta semana se espera cambiar el reconocimiento por color a un reconocimien
 # Cinemática
 Se investigó sobre la cinemática directa e inversa, como también sobre matrices de transformaciones homogéneas.
 
-(Objetivo pendiente)
+Para esta semana se espera:
+* Obtener una función para transformar entre los dos sistemas
+* Obtener la cinemática del robot
 # General
 Se añadió una nueva página a la wiki "Comandos útiles".
 ***
