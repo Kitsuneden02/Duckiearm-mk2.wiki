@@ -7,6 +7,7 @@
 * $ screen -S _**pantalla**_ | Crear una pantalla
 * $ screen -r _**pantalla**_ | "Ingresar" a una pantalla
 * $ screen -d _**pantalla**_ | Salir de una pantalla
+* $ screen -X -S _**pantalla**_ | Detiene y borra una pantalla
 * $ python _**archivo**_ | Ejecutar un script de python
 * Ctrl + C | Matar proceso actual
 
