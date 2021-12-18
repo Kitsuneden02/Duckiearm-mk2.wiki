@@ -1,5 +1,10 @@
 # Visión Computacional
-texto otra vez
+En esta ocasión, para eliminar todo error en la detección remanente del paso anterior, se decidió mezclar ambos tipos de detección. Así, con estas dos máscaras fusionadas, se obtendría una detección limpia, precisa, y centrada en el punto que se quiso desde el principio.
+De esta forma también se mostraban las coordenadas y se almacenaban como un dato a usar junto a la cinemática.
+
+![Captura de la visión obtenida esta semana](https://github.com/Kitsuneden02/Duckiearm-mk2/blob/523af9d7bf2fcc2d667e0248f2904e3758052390/Imagenes/Captura%20de%20Pantalla%202021-12-17%20a%20la(s)%2023.42.06.png)
+
+
 
 # Cinemática
 
