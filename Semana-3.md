@@ -1,5 +1,5 @@
 # Visión Computacional
- texto xd
+Se mejoró la detección del brazo. Primeramente se reemplazó el círculo verde con una línea por una figura sin esta misma. Además, para disminuir fallas, se fusionaron las máscaras. Tanto
 
 # Cinemática
 
