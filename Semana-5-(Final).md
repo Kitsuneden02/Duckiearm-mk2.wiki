@@ -7,3 +7,6 @@ No obstante, esto no aumentó de forma significativa el puntaje, solo se logró 
 Para finalizar este proyecto se realizó una interfaz en Python en la cual uno puede ingresarle una posición deseada en milímetros del mundo real y a través de la red neuronal, ésta le entrega al brazo los ángulos que necesita para desplazarse a la posición deseada.
 
 ![](https://github.com/Kitsuneden02/Duckiearm-mk2/blob/main/Imagenes/imagen_2021-12-17_221732.png?raw=true)
+
+![](https://github.com/Kitsuneden02/Duckiearm-mk2/blob/main/Imagenes/VID_21610213_183642_051.gif?raw=true)
+> Nota: Las dos imágenes no tienen relación en cuanto a las coordenadas mostradas.
